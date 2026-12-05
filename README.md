@@ -165,13 +165,15 @@ The code is released under the [Apache License 2.0](LICENSE).
 ## Citation
 
 ```bibtex
-@misc{zhao2026msgptrethinkingmsmsnovo,
-      title={MS-GPT: Rethinking MS/MS De Novo Structure Elucidation as Spectrum-Induced Posterior Querying of a Molecule-Language Model},
-      author={Xin Zhao and Yumin Liu and Zhuo Li and Weichu Zheng and Feng Zhu and Xiaokang Yang and Yaohui Jin and Yanyan Xu},
-      year={2026},
-      eprint={2607.23607},
-      archivePrefix={arXiv},
-      primaryClass={cs.LG},
-      url={https://arxiv.org/abs/2607.23607},
+@inproceedings{zhao2027msgpt,
+  title     = {MS-GPT: Rethinking MS/MS De Novo Structure Elucidation as Spectrum-Induced Posterior Querying of a Molecule-Language Model},
+  author    = {Xin Zhao and Yumin Liu and Zhuo Li and Weichu Zheng and Feng Zhu and Xiaokang Yang and Yaohui Jin and Yanyan Xu},
+  booktitle = {Proceedings of the 33rd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.1},
+  series    = {KDD 2027},
+  year      = {2027},
+  isbn      = {979-8-4007-3134-1},
+  publisher = {Association for Computing Machinery},
+  doi       = {10.1145/3862868.3871600},
+  url       = {https://arxiv.org/abs/2607.23607}
 }
 ```
